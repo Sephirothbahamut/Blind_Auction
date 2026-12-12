@@ -1,0 +1,73 @@
+{
+"title": { "text": "Sirament II", "font": ""},
+"background": "",
+"filters":
+	{
+	"ranks": 
+		[
+			{"name": "Unranked"   , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/b/bb/Rank_Icon_0.png/100px-Rank_Icon_0.png"},
+			{"name": "Substance"  , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/5/59/Rank_Icon_1.png/100px-Rank_Icon_1.png"},
+			{"name": "Molecule"   , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/8/85/Rank_Icon_2.png/100px-Rank_Icon_2.png"},
+			{"name": "Atom"       , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/8/89/Rank_Icon_3.png/100px-Rank_Icon_3.png"},
+			{"name": "Proton"     , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/9/93/Rank_Icon_4.png/100px-Rank_Icon_4.png"},
+			{"name": "Neutron"    , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/d/de/Rank_Icon_5.png/100px-Rank_Icon_5.png"},
+			{"name": "Electron"   , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/1/1e/Rank_Icon_6.png/100px-Rank_Icon_6.png"},
+			{"name": "Quark"      , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/8/87/Rank_Icon_7.png/100px-Rank_Icon_7.png"},
+			{"name": "Superstring", "icon_url": "https://static.wikitide.net/strinovawiki/thumb/6/65/Rank_Icon_8.png/100px-Rank_Icon_8.png"},
+			{"name": "Singularity", "icon_url": "https://static.wikitide.net/strinovawiki/thumb/7/7d/Rank_Icon_9.png/100px-Rank_Icon_9.png"}
+		],
+	"attack_characters": 
+		[
+			{"name": "Galatea"  , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/f/ff/Galatea_Profile.png/80px-Galatea_Profile.png"},
+			{"name": "Celestia" , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/b/bf/Celestia_Profile.png/80px-Celestia_Profile.png"},
+			{"name": "Fuchisa"  , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/a/ad/Fuchsia_Profile.png/80px-Fuchsia_Profile.png"},
+			{"name": "Maddalena", "icon_url": "https://static.wikitide.net/strinovawiki/thumb/0/03/Maddelena_Profile.png/80px-Maddelena_Profile.png"},
+			{"name": "Audery"   , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/1/16/Audrey_Profile.png/80px-Audrey_Profile.png"},
+			{"name": "Cielle"   , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/6/6a/Cielle_Profile.png/80px-Cielle_Profile.png"},
+			{"name": "Bai Mo"   , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/b/ba/Bai_Mo_Profile.png/80px-Bai_Mo_Profile.png"},
+			{"name": "Raiichi"  , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/1/14/Reiichi_Profile.png/80px-Reiichi_Profile.png"},
+			{"name": "Nora"     , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/1/1d/Nora_Profile.png/80px-Nora_Profile.png"},
+			{"name": "Fragrans" , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/a/a8/Fragrans_Profile.png/80px-Fragrans_Profile.png"},
+			{"name": "Mara"     , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/5/51/Mara_Profile.png/80px-Mara_Profile.png"},
+			{"name": "Kanami"   , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/c/c4/Kanami_Profile.png/80px-Kanami_Profile.png"},
+			{"name": "Eika"     , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/a/a8/Eika_Profile.png/80px-Eika_Profile.png"},
+			{"name": "Lawine"   , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/a/aa/Lawine_Profile.png/80px-Lawine_Profile.png"},
+			{"name": "Ming"     , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/7/78/Ming_Profile.png/80px-Ming_Profile.png"},
+			{"name": "Meredith" , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/5/56/Meredith_Profile.png/80px-Meredith_Profile.png"}
+	
+		],
+		"defense_characters": 
+		[
+			{"name": "Galatea"  , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/f/ff/Galatea_Profile.png/80px-Galatea_Profile.png"},
+			{"name": "Celestia" , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/b/bf/Celestia_Profile.png/80px-Celestia_Profile.png"},
+			{"name": "Fuchisa"  , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/a/ad/Fuchsia_Profile.png/80px-Fuchsia_Profile.png"},
+			{"name": "Maddalena", "icon_url": "https://static.wikitide.net/strinovawiki/thumb/0/03/Maddelena_Profile.png/80px-Maddelena_Profile.png"},
+			{"name": "Audery"   , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/1/16/Audrey_Profile.png/80px-Audrey_Profile.png"},
+			{"name": "Cielle"   , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/6/6a/Cielle_Profile.png/80px-Cielle_Profile.png"},
+			{"name": "Bai Mo"   , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/b/ba/Bai_Mo_Profile.png/80px-Bai_Mo_Profile.png"},
+			{"name": "Chiyo"    , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/9/93/Chiyo_Profile.png/80px-Chiyo_Profile.png"},
+			{"name": "Kokona"   , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/1/16/Kokona_Profile.png/80px-Kokona_Profile.png"},
+			{"name": "Leona"    , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/b/b4/Leona_Profile.png/80px-Leona_Profile.png"},
+			{"name": "Flavia"   , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/f/f2/Flavia_Profile.png/80px-Flavia_Profile.png"},
+			{"name": "Nobunaga" , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/2/20/Nobunaga_Profile.png/80px-Nobunaga_Profile.png"},
+			{"name": "Yugiri"   , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/d/d5/Yugiri_Profile.png/80px-Yugiri_Profile.png"},
+			{"name": "Michele"  , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/f/f9/Michele_Profile.png/80px-Michele_Profile.png"},
+			{"name": "Yvette"   , "icon_url": "https://static.wikitide.net/strinovawiki/thumb/3/37/Yvette_Profile.png/80px-Yvette_Profile.png"}
+		]
+	},
+"elements_keys":
+	[
+	{"name": "In-game name", "type": "string"},
+	{"name": "In-game Id", "type": "number"},
+	{"name": "Discord name", "type": "string"},
+	[{"name": "Rank", "filter": "ranks"}, {"name": "Rank Division", "type": "number"}],
+	{"name": "Attack characters", "filter": "attack_characters"},
+	{"name": "Defence characters", "filter": "defense_characters"},
+	{"name": "Mic & Voice Chat", "type": "boolean"},
+	{"name": "Additional notes", "type": "string"}
+	]
+}
+
+
+
+

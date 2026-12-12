@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Client</title>
+	<script src="https://unpkg.com/peerjs@1.5.5/dist/peerjs.min.js"></script>
+</head>
+<body>
+	<div id="errors"></div>
+	
+	<div id="chat_history"></div>
+	<input id="chat_input" type="text" placeholder="Message">
+
+	<script>
+		function validate_object(instance)
+			{
+			return typeof instance === 'object' && instance !== null;
+			}
+	
+		const text_errors = document.getElementById("errors");
+		const hostId = new URLSearchParams(window.location.search).get("host");
+		const username = new URLSearchParams(window.location.search).get("username");
+		
+		const chat_history= document.getElementById("chat_history");
+		const chat_input = document.getElementById("chat_input");
+
+		function log_error(message)
+			{
+			console.error(message);
+			text_errors.textContent = message;
+			};
+			
+		function chat_add_message(chat_packet)
+			{
+			const line = document.createElement("div");
+			line.textContent = chat_packet.username + ": " + chat_packet.text;
+			chat_history.appendChild(line);
+			};
+			
+		function evaluate_message(data) 
+			{
+			if(!validate_object(data))
+				{
+				log_error("Invalid packet.");
+				console.error(data);
+				return;
+				}
+			if(!Object.hasOwn(data, "type"))
+				{
+				log_error("Invalid packet, missing type.");
+				console.error(data);
+				return;
+				}
+			
+			switch(data.type)
+				{
+				case "chat_message": chat_add_message(data.content);
+				}
+			}
+
+		if (!hostId || !username) 	
+			{
+			log_error("Missing host ID or username in URL.");
+			}
+		else 
+			{
+			const peer = new Peer();
+			let connection = null;
+
+			peer.on("open", () => 
+				{
+				connection = peer.connect(hostId);
+
+				connection.on("data", (data) => evaluate_message(data));
+				connection.on("error", (error) => log_error("Connection error: " + error.message));
+				});
+
+			peer.on("error", (error) => log_error("Peer error: " + error.message));
+
+			chat_input.addEventListener("keydown", (event) => 
+				{
+				if (event.key !== "Enter") { return; }
+
+				const text = chat_input.value.trim();
+				if (!text) { return; }
+
+				if (connection && connection.open) 
+					{ 
+					connection.send(
+						{
+						type: "chat_message",
+						content:
+							{
+							username: username,
+							text: text
+							}
+						}); 
+					}
+				chat_input.value = "";
+				});
+			}
+	</script>
+</body>
+</html>
