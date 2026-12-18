@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Client</title>
+	<link rel="stylesheet" href="style.css">
+	<script src="https://unpkg.com/peerjs@1.5.5/dist/peerjs.min.js"></script>
+</head>
+<body>
+	<div class="barnack_module" path="/modules/error.html"></div>
+	<input id="username" type="text" placeholder="Username">
+	<button type="button" id="connect">Connect</button>
+
+	<script>
+		const textbox_username = document.getElementById("username");
+		const btn_connect = document.getElementById("connect");
+		const text_errors = document.getElementById("errors");
+			
+		const hostId = new URLSearchParams(window.location.search).get("host");
+		if(!hostId) { log_error("Missing host ID in URL."); }
+		
+		btn_connect.onclick = () =>
+			{
+			if(!hostId) 
+				{
+				log_error("Missing host ID in URL."); 
+				return;
+				}
+			if(textbox_username.value.trim() === "")
+				{
+				log_error("Empty username.");
+				return;
+				}
+			
+			const next_url = new URL("./client.html", window.location);
+			next_url.search = window.location.search;
+			next_url.searchParams.set("username", textbox_username.value.trim());
+			window.location = next_url;
+			};
+	</script>
+</body>
+</html>

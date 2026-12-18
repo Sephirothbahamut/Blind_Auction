@@ -1,0 +1,83 @@
+h1
+	{
+	color: #FF0000;
+	}
+
+body
+	{
+	padding: 0;
+	margin:  0;
+		
+	background-color: rgb(0, 0, 0);
+	color: rgb(240, 240, 245);
+	font-size: 18px;
+	
+	/*background-image: url("./background.jpg");*/
+	min-height: 100%;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	background-position: center;
+	background-size: cover;
+	}
+
+.barnack_module
+	{
+	padding: 8px;
+	margin: 3px;
+		
+	--c1: #15202550;
+	--c2: #05101550;
+	--colour_border: #50505080;
+	
+	background: radial-gradient(circle, var(--c1), var(--c2));
+	
+	border-radius: 4px;
+	border-top:    4px groove var(--colour_border);
+	border-left:   4px ridge  var(--colour_border);
+	border-right:  4px groove var(--colour_border);
+	border-bottom: 4px ridge  var(--colour_border);
+	}
+	
+.chat_box
+	{
+	color: inherit;
+		
+	padding: 8px;
+	margin: 3px;
+		
+	--c1: #15202550;
+	--c2: #05101550;
+	--colour_border: #50505080;
+	
+	background: radial-gradient(circle, var(--c1), var(--c2));
+	
+	border-radius: 8px;
+	border-top:    2px groove var(--colour_border);
+	border-left:   2px ridge  var(--colour_border);
+	border-right:  2px groove var(--colour_border);
+	border-bottom: 2px ridge  var(--colour_border);
+	}
+
+.history
+	{
+	min-height: 64px;
+	max-height: 300px;
+	overflow-y: scroll;
+	scrollbar-color: #001510 #100515;
+	scrollbar-width: 16px;
+	
+	padding: 8px;
+	margin: 3px;
+		
+	--c1: #15202550;
+	--c2: #05101550;
+	--colour_border: #60606080;
+	
+	background: radial-gradient(circle, var(--c1), var(--c2));
+	
+	border-radius: 8px;
+	border-top:    4px groove var(--colour_border);
+	border-left:   4px ridge  var(--colour_border);
+	border-right:  4px groove var(--colour_border);
+	border-bottom: 4px ridge  var(--colour_border);
+	}

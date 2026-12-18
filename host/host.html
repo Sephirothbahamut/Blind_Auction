@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Host</title>
+	<link rel="stylesheet" href="../style.css">
+	
+	<script type="module" src="./host.js" defer></script>
+</head>
+
+<body>
+	<label for="config">Select a config file for the auction: </label>
+	<input type="file" id="config" accept="config/json" />
+	<br/>
+	<label for="config">Select an elements file for the auction: </label>
+	<input type="file" id="elements" accept="elements/json" disabled/>
+	<br/>
+	<button id="initialize" disabled>Initialize</button>
+	<input id="connection_link_box" type="text" readonly/>
+	
+	<div class="html_module" path="./../modules/chat.html" ></div>
+	<div class="html_module" path="./../modules/error.html"></div>
+	
+	<div class="html_module" path="./../modules/content_table.html"></div>
+</body>
+</html>
